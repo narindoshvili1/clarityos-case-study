@@ -1,0 +1,1292 @@
+<!DOCTYPE html>
+<!-- saved from url=(0052)file:///Users/natia/Downloads/clarityos.html#pricing -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ClarityOS — AI-Powered Decision Management</title>
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link href="./ClarityOS — AI-Powered Decision Management_files/css2" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg: #0F1115;
+    --bg2: #13161C;
+    --bg3: #1A1E27;
+    --border: rgba(255,255,255,0.07);
+    --border2: rgba(255,255,255,0.12);
+    --text: #F0F2F7;
+    --muted: #8891A5;
+    --accent: #6366F1;
+    --accent2: #8B5CF6;
+    --blue: #3B82F6;
+    --glow: rgba(99,102,241,0.15);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  a { text-decoration: none; color: inherit; }
+
+  /* NAVBAR */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    padding: 0 48px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(15,17,21,0.7);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .logo {
+    font-size: 18px;
+    font-weight: 700;
+    background: linear-gradient(135deg, #6366F1, #A78BFA);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    letter-spacing: -0.3px;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+  }
+
+  .nav-links a {
+    font-size: 14px;
+    color: var(--muted);
+    transition: color 0.2s ease;
+  }
+
+  .nav-links a:hover { color: var(--text); }
+
+  .btn-primary {
+    background: linear-gradient(135deg, var(--accent), var(--accent2));
+    color: #fff;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 0 24px rgba(99,102,241,0.3);
+  }
+
+  .btn-primary:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 32px rgba(99,102,241,0.45);
+  }
+
+  .btn-ghost {
+    background: transparent;
+    color: var(--text);
+    border: 1px solid var(--border2);
+    padding: 10px 22px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+  }
+
+  .btn-ghost:hover {
+    background: rgba(255,255,255,0.05);
+    border-color: rgba(255,255,255,0.2);
+    transform: translateY(-1px);
+  }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    padding: 120px 48px 80px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: 10%;
+    left: -10%;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(99,102,241,0.12) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: 20%;
+    right: -5%;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(139,92,246,0.1) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(99,102,241,0.1);
+    border: 1px solid rgba(99,102,241,0.25);
+    border-radius: 100px;
+    padding: 5px 14px;
+    font-size: 12px;
+    color: #A5B4FC;
+    font-weight: 500;
+    margin-bottom: 24px;
+  }
+
+  .badge-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #6366F1;
+    animation: pulse 2s infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.4; }
+  }
+
+  .hero h1 {
+    font-size: clamp(36px, 4.5vw, 56px);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -1.5px;
+    margin-bottom: 20px;
+  }
+
+  .hero h1 span {
+    background: linear-gradient(135deg, #6366F1 0%, #A78BFA 50%, #60A5FA 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .hero p {
+    font-size: 17px;
+    color: var(--muted);
+    max-width: 480px;
+    line-height: 1.75;
+    margin-bottom: 36px;
+  }
+
+  .hero-actions {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+  }
+
+  .hero-actions .btn-primary { padding: 13px 28px; font-size: 15px; }
+  .hero-actions .btn-ghost { padding: 13px 28px; font-size: 15px; }
+
+  .hero-note {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 14px;
+  }
+
+  /* DASHBOARD MOCK */
+  .dashboard-mock {
+    background: var(--bg2);
+    border: 1px solid var(--border2);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 32px 80px rgba(0,0,0,0.5), 0 0 0 1px rgba(255,255,255,0.04);
+    position: relative;
+  }
+
+  .dash-header {
+    padding: 14px 20px;
+    background: var(--bg3);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .dash-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+  }
+
+  .dash-body {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .dash-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+  }
+
+  .dash-card {
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    transition: border-color 0.2s ease;
+  }
+
+  .dash-card:hover { border-color: var(--border2); }
+
+  .dash-card-label {
+    font-size: 10px;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 6px;
+  }
+
+  .dash-card-val {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--text);
+    letter-spacing: -0.5px;
+  }
+
+  .dash-card-sub {
+    font-size: 11px;
+    color: #4ADE80;
+    margin-top: 3px;
+  }
+
+  .dash-card-sub.red { color: #F87171; }
+
+  .dash-task-list {
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+  }
+
+  .dash-task-title {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 12px;
+  }
+
+  .task-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .task-item:last-child { border-bottom: none; }
+
+  .task-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  .task-text { font-size: 13px; color: var(--text); flex: 1; }
+  .task-tag {
+    font-size: 10px;
+    font-weight: 600;
+    padding: 3px 8px;
+    border-radius: 100px;
+  }
+
+  .tag-high { background: rgba(239,68,68,0.15); color: #F87171; }
+  .tag-med { background: rgba(245,158,11,0.15); color: #FBBF24; }
+  .tag-low { background: rgba(74,222,128,0.15); color: #4ADE80; }
+
+  .ai-bar {
+    background: linear-gradient(135deg, rgba(99,102,241,0.12), rgba(139,92,246,0.08));
+    border: 1px solid rgba(99,102,241,0.2);
+    border-radius: 12px;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .ai-icon {
+    width: 28px;
+    height: 28px;
+    background: linear-gradient(135deg, #6366F1, #8B5CF6);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    flex-shrink: 0;
+  }
+
+  .ai-text { font-size: 12px; color: #A5B4FC; flex: 1; }
+  .ai-text strong { color: var(--text); font-weight: 600; }
+
+  /* SECTION BASE */
+  section { padding: 100px 48px; }
+  .section-inner { max-width: 1200px; margin: 0 auto; }
+
+  .section-tag {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--accent);
+    margin-bottom: 14px;
+  }
+
+  .section-title {
+    font-size: clamp(30px, 3.5vw, 42px);
+    font-weight: 700;
+    letter-spacing: -1px;
+    margin-bottom: 16px;
+    line-height: 1.15;
+  }
+
+  .section-sub {
+    font-size: 17px;
+    color: var(--muted);
+    max-width: 540px;
+    line-height: 1.75;
+    margin-bottom: 60px;
+  }
+
+  /* SOCIAL PROOF */
+  .social-proof {
+    padding: 40px 48px 80px;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    background: rgba(255,255,255,0.01);
+  }
+
+  .proof-label {
+    text-align: center;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 32px;
+  }
+
+  .brand-logos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 48px;
+    flex-wrap: wrap;
+    margin-bottom: 60px;
+  }
+
+  .brand-logo {
+    font-size: 16px;
+    font-weight: 700;
+    color: rgba(255,255,255,0.2);
+    letter-spacing: -0.3px;
+    transition: color 0.2s ease;
+    cursor: default;
+  }
+
+  .brand-logo:hover { color: rgba(255,255,255,0.4); }
+
+  .testimonials {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .testimonial {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+    transition: border-color 0.25s ease, transform 0.25s ease;
+  }
+
+  .testimonial:hover {
+    border-color: var(--border2);
+    transform: translateY(-2px);
+  }
+
+  .testimonial p {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.7;
+    margin-bottom: 20px;
+  }
+
+  .testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .author-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 700;
+    color: #fff;
+    flex-shrink: 0;
+  }
+
+  .author-name { font-size: 13px; font-weight: 600; color: var(--text); }
+  .author-role { font-size: 11px; color: var(--muted); }
+
+  /* FEATURES */
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .feature-card {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 32px;
+    transition: border-color 0.25s ease, transform 0.25s ease, background 0.25s ease;
+    cursor: default;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .feature-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(99,102,241,0.04), transparent);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+
+  .feature-card:hover::before { opacity: 1; }
+
+  .feature-card:hover {
+    border-color: rgba(99,102,241,0.3);
+    transform: translateY(-3px);
+  }
+
+  .feature-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+
+  .feature-card h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    letter-spacing: -0.3px;
+  }
+
+  .feature-card p {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.7;
+  }
+
+  /* HOW IT WORKS */
+  .how-it-works { background: rgba(255,255,255,0.01); }
+
+  .steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    position: relative;
+  }
+
+  .steps::before {
+    content: '';
+    position: absolute;
+    top: 32px;
+    left: 16.5%;
+    right: 16.5%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--border2), transparent);
+  }
+
+  .step {
+    text-align: center;
+    position: relative;
+  }
+
+  .step-num {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: var(--bg3);
+    border: 1px solid var(--border2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 24px;
+    font-size: 20px;
+    font-weight: 700;
+    background: linear-gradient(135deg, rgba(99,102,241,0.15), rgba(139,92,246,0.1));
+    border: 1px solid rgba(99,102,241,0.25);
+    color: #A5B4FC;
+    position: relative;
+    z-index: 1;
+  }
+
+  .step h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    letter-spacing: -0.3px;
+  }
+
+  .step p {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.7;
+    max-width: 260px;
+    margin: 0 auto;
+  }
+
+  /* VISUAL SECTION */
+  .visual-section { background: var(--bg); }
+
+  .dashboard-full {
+    background: var(--bg2);
+    border: 1px solid var(--border2);
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 40px 100px rgba(0,0,0,0.5), 0 0 0 1px rgba(255,255,255,0.03);
+  }
+
+  .dash-full-header {
+    background: var(--bg3);
+    border-bottom: 1px solid var(--border);
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .dash-full-header-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .dash-sidebar-tabs {
+    display: flex;
+    gap: 4px;
+  }
+
+  .dash-tab {
+    padding: 6px 14px;
+    border-radius: 8px;
+    font-size: 12px;
+    color: var(--muted);
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .dash-tab.active {
+    background: rgba(99,102,241,0.15);
+    color: #A5B4FC;
+  }
+
+  .dash-full-body {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    min-height: 420px;
+  }
+
+  .dash-sidebar {
+    border-right: 1px solid var(--border);
+    padding: 20px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .sidebar-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 12px;
+    border-radius: 10px;
+    font-size: 13px;
+    color: var(--muted);
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .sidebar-item:hover { background: rgba(255,255,255,0.04); color: var(--text); }
+
+  .sidebar-item.active {
+    background: rgba(99,102,241,0.12);
+    color: #A5B4FC;
+    font-weight: 500;
+  }
+
+  .sidebar-icon { font-size: 14px; }
+
+  .dash-main {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .dash-main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  .dash-main-title { font-size: 20px; font-weight: 700; letter-spacing: -0.5px; }
+  .dash-main-sub { font-size: 13px; color: var(--muted); margin-top: 3px; }
+
+  .dash-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+
+  .stat-card {
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px;
+  }
+
+  .stat-label { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px; }
+  .stat-val { font-size: 26px; font-weight: 700; letter-spacing: -1px; }
+  .stat-change { font-size: 11px; margin-top: 4px; }
+
+  .up { color: #4ADE80; }
+  .down { color: #F87171; }
+
+  .chart-bar-area {
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px;
+    height: 140px;
+    display: flex;
+    align-items: flex-end;
+    gap: 8px;
+  }
+
+  .bar-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    height: 100%;
+    justify-content: flex-end;
+  }
+
+  .bar {
+    width: 100%;
+    border-radius: 4px 4px 0 0;
+    background: linear-gradient(to top, #6366F1, #8B5CF6);
+    transition: opacity 0.2s ease;
+    min-height: 4px;
+  }
+
+  .bar:hover { opacity: 0.8; }
+
+  .bar-label { font-size: 10px; color: var(--muted); }
+
+  /* PRICING */
+  .pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .pricing-card {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 36px 30px;
+    transition: border-color 0.25s ease, transform 0.25s ease;
+    position: relative;
+  }
+
+  .pricing-card:hover { transform: translateY(-3px); }
+
+  .pricing-card.featured {
+    border-color: rgba(99,102,241,0.4);
+    background: linear-gradient(180deg, rgba(99,102,241,0.06), var(--bg2));
+  }
+
+  .pricing-badge {
+    position: absolute;
+    top: -13px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: linear-gradient(135deg, #6366F1, #8B5CF6);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 4px 16px;
+    border-radius: 100px;
+    white-space: nowrap;
+  }
+
+  .plan-name { font-size: 14px; font-weight: 600; color: var(--muted); margin-bottom: 8px; }
+  .plan-price { font-size: 44px; font-weight: 800; letter-spacing: -2px; line-height: 1; margin-bottom: 4px; }
+  .plan-price span { font-size: 16px; font-weight: 400; color: var(--muted); letter-spacing: 0; }
+  .plan-desc { font-size: 13px; color: var(--muted); margin-bottom: 28px; }
+
+  .plan-features { list-style: none; display: flex; flex-direction: column; gap: 12px; margin-bottom: 32px; }
+
+  .plan-features li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  .check {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: rgba(99,102,241,0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+    color: #A5B4FC;
+    flex-shrink: 0;
+  }
+
+  /* CTA */
+  .cta-section {
+    padding: 100px 48px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .cta-section::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 800px;
+    height: 400px;
+    background: radial-gradient(ellipse, rgba(99,102,241,0.12) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .cta-box {
+    max-width: 680px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+  }
+
+  .cta-box h2 {
+    font-size: clamp(32px, 4vw, 52px);
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+  }
+
+  .cta-box p {
+    font-size: 17px;
+    color: var(--muted);
+    margin-bottom: 40px;
+    line-height: 1.75;
+  }
+
+  .cta-actions {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .cta-actions .btn-primary { padding: 16px 36px; font-size: 16px; }
+  .cta-actions .btn-ghost { padding: 16px 36px; font-size: 16px; }
+
+  /* FOOTER */
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 48px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+    gap: 24px;
+  }
+
+  .footer-links {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+    flex-wrap: wrap;
+  }
+
+  .footer-links a {
+    font-size: 13px;
+    color: var(--muted);
+    transition: color 0.2s ease;
+  }
+
+  .footer-links a:hover { color: var(--text); }
+
+  .footer-copy { font-size: 12px; color: var(--muted); }
+
+  /* RESPONSIVE */
+  @media (max-width: 900px) {
+    nav { padding: 0 24px; }
+    .nav-links { display: none; }
+    .hero { grid-template-columns: 1fr; gap: 60px; padding: 100px 24px 60px; text-align: center; }
+    .hero p { max-width: 100%; }
+    .hero-actions { justify-content: center; }
+    section { padding: 70px 24px; }
+    .features-grid, .testimonials, .pricing-grid { grid-template-columns: 1fr; }
+    .steps { grid-template-columns: 1fr; gap: 48px; }
+    .steps::before { display: none; }
+    .dash-stats { grid-template-columns: 1fr 1fr; }
+    .dash-full-body { grid-template-columns: 1fr; }
+    .dash-sidebar { display: none; }
+    .social-proof { padding: 40px 24px; }
+    footer { padding: 32px 24px; flex-direction: column; align-items: flex-start; }
+    .brand-logos { gap: 24px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="logo">ClarityOS</div>
+  <ul class="nav-links">
+    <li><a href="file:///Users/natia/Downloads/clarityos.html#features">Features</a></li>
+    <li><a href="file:///Users/natia/Downloads/clarityos.html#how">How it Works</a></li>
+    <li><a href="file:///Users/natia/Downloads/clarityos.html#pricing">Pricing</a></li>
+  </ul>
+  <button class="btn-primary" onclick="document.getElementById(&#39;cta&#39;).scrollIntoView({behavior:&#39;smooth&#39;})">Get Clarity</button>
+</nav>
+
+<!-- HERO -->
+<div style="max-width:1200px;margin:0 auto;">
+  <div class="hero">
+    <div class="hero-left">
+      <div class="badge">
+        <div class="badge-dot"></div>
+        Now in public beta — AI-powered clarity
+      </div>
+      <h1>Stop managing tasks.<br><span>Start making better decisions.</span></h1>
+      <p>ClarityOS uses advanced AI to cut through the noise, prioritize what actually matters, and give you the mental clarity to do your best work — every single day.</p>
+      <div class="hero-actions">
+        <button class="btn-primary" onclick="document.getElementById(&#39;cta&#39;).scrollIntoView({behavior:&#39;smooth&#39;})">Start for free →</button>
+        <button class="btn-ghost" onclick="document.getElementById(&#39;how&#39;).scrollIntoView({behavior:&#39;smooth&#39;})">See how it works</button>
+      </div>
+      <p class="hero-note">No credit card required · Free 14-day trial · Cancel anytime</p>
+    </div>
+
+    <div class="hero-right">
+      <div class="dashboard-mock">
+        <div class="dash-header">
+          <div class="dash-dot" style="background:#FF5F57"></div>
+          <div class="dash-dot" style="background:#FFBD2E"></div>
+          <div class="dash-dot" style="background:#28C840"></div>
+          <span style="margin-left:12px;font-size:11px;color:var(--muted);">ClarityOS Dashboard</span>
+        </div>
+        <div class="dash-body">
+          <div class="dash-row">
+            <div class="dash-card">
+              <div class="dash-card-label">Focus Score</div>
+              <div class="dash-card-val">87</div>
+              <div class="dash-card-sub">↑ 12 today</div>
+            </div>
+            <div class="dash-card">
+              <div class="dash-card-label">Decisions</div>
+              <div class="dash-card-val">24</div>
+              <div class="dash-card-sub">cleared</div>
+            </div>
+            <div class="dash-card">
+              <div class="dash-card-label">Pending</div>
+              <div class="dash-card-val">3</div>
+              <div class="dash-card-sub red">↓ 61% less</div>
+            </div>
+          </div>
+          <div class="dash-task-list">
+            <div class="dash-task-title">Today's Priority Queue</div>
+            <div class="task-item">
+              <div class="task-dot" style="background:#F87171"></div>
+              <span class="task-text">Finalize client proposal</span>
+              <span class="task-tag tag-high">High</span>
+            </div>
+            <div class="task-item">
+              <div class="task-dot" style="background:#FBBF24"></div>
+              <span class="task-text">Review design mockups</span>
+              <span class="task-tag tag-med">Medium</span>
+            </div>
+            <div class="task-item">
+              <div class="task-dot" style="background:#4ADE80"></div>
+              <span class="task-text">Weekly team sync notes</span>
+              <span class="task-tag tag-low">Low</span>
+            </div>
+            <div class="task-item">
+              <div class="task-dot" style="background:#4ADE80"></div>
+              <span class="task-text">Update project roadmap</span>
+              <span class="task-tag tag-low">Low</span>
+            </div>
+          </div>
+          <div class="ai-bar">
+            <div class="ai-icon">✦</div>
+            <div class="ai-text"><strong>AI Insight:</strong> You work 38% better before 2pm — 3 critical tasks scheduled for your peak window.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SOCIAL PROOF -->
+<div class="social-proof">
+  <div class="section-inner">
+    <div class="proof-label">Trusted by remote workers, freelancers, and creatives at</div>
+    <div class="brand-logos">
+      <span class="brand-logo">Notion</span>
+      <span class="brand-logo">Figma</span>
+      <span class="brand-logo">Linear</span>
+      <span class="brand-logo">Vercel</span>
+      <span class="brand-logo">Loom</span>
+      <span class="brand-logo">Framer</span>
+    </div>
+    <div class="testimonials">
+      <div class="testimonial" style="opacity: 1; transform: translateY(0px); transition: opacity 0.5s, transform 0.5s, border-color 0.25s;">
+        <p>"ClarityOS completely changed how I approach my workday. I used to have 40+ tasks pulling me in every direction. Now I know exactly what to do first and why."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background:linear-gradient(135deg,#6366F1,#8B5CF6)">JK</div>
+          <div>
+            <div class="author-name">James Kirkland</div>
+            <div class="author-role">Senior Product Designer, Remote</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial" style="opacity: 1; transform: translateY(0px); transition: opacity 0.5s, transform 0.5s, border-color 0.25s;">
+        <p>"As a freelancer juggling 6 clients, decision fatigue was killing my output. ClarityOS's AI sorted my priorities in minutes. It's like having a really smart chief of staff."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background:linear-gradient(135deg,#EC4899,#F43F5E)">SR</div>
+          <div>
+            <div class="author-name">Sofia Reyes</div>
+            <div class="author-role">Independent UX Consultant</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial" style="opacity: 1; transform: translateY(0px); transition: opacity 0.5s, transform 0.5s, border-color 0.25s;">
+        <p>"I was skeptical of another productivity app. ClarityOS is different — it doesn't add to your system, it simplifies it. My focus score went from 42 to 89 in two weeks."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background:linear-gradient(135deg,#0EA5E9,#3B82F6)">MT</div>
+          <div>
+            <div class="author-name">Marcus Tan</div>
+            <div class="author-role">Creative Director &amp; Founder</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FEATURES -->
+<section id="features">
+  <div class="section-inner">
+    <div class="section-tag">Features</div>
+    <h2 class="section-title">Everything you need to think<br>and work at your best</h2>
+    <p class="section-sub">Four powerful modules that work together to eliminate mental clutter and put you in control of your most important decisions.</p>
+    <div class="features-grid">
+      <div class="feature-card" style="opacity: 1; transform: translateY(0px); transition: opacity 0.5s, transform 0.5s, border-color 0.25s;">
+        <div class="feature-icon" style="background:rgba(99,102,241,0.12);color:#A5B4FC">✦</div>
+        <h3>AI Decision Engine</h3>
+        <p>Our proprietary AI analyzes your tasks, deadlines, energy levels, and work patterns to surface the decisions that matter most — ranked by impact, urgency, and alignment with your goals.</p>
+      </div>
+      <div class="feature-card" style="opacity: 1; transform: translateY(0px); transition: opacity 0.5s, transform 0.5s, border-color 0.25s;">
+        <div class="feature-icon" style="background:rgba(59,130,246,0.12);color:#93C5FD">◎</div>
+        <h3>Focus Mode</h3>
+        <p>Enter a distraction-free environment where ClarityOS shows you only your single most important task. No notifications, no noise — just you and the work that moves the needle.</p>
+      </div>
+      <div class="feature-card" style="opacity: 1; transform: translateY(0px); transition: opacity 0.5s, transform 0.5s, border-color 0.25s;">
+        <div class="feature-icon" style="background:rgba(74,222,128,0.1);color:#86EFAC">⬡</div>
+        <h3>Smart Insights</h3>
+        <p>Track your decision-making patterns, focus streaks, and productivity rhythms over time. Understand when you're at your peak and schedule your hardest work accordingly.</p>
+      </div>
+      <div class="feature-card" style="opacity: 1; transform: translateY(0px); transition: opacity 0.5s, transform 0.5s, border-color 0.25s;">
+        <div class="feature-icon" style="background:rgba(251,191,36,0.1);color:#FDE68A">◈</div>
+        <h3>Predictive Planning</h3>
+        <p>ClarityOS learns how long things actually take you, not how long you think they'll take. Get realistic schedules, proactive warnings, and AI-generated weekly plans that actually hold.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how" class="how-it-works">
+  <div class="section-inner">
+    <div class="section-tag">How it works</div>
+    <h2 class="section-title">Three steps to total clarity</h2>
+    <p class="section-sub">Getting started takes less than 5 minutes. No complex setup, no learning curve — just connect your tools and let the AI do the heavy thinking.</p>
+    <div class="steps">
+      <div class="step" style="opacity: 1; transform: translateY(0px); transition: opacity 0.5s, transform 0.5s, border-color 0.25s;">
+        <div class="step-num">1</div>
+        <h3>Input your tasks</h3>
+        <p>Add tasks manually, connect your existing apps like Notion, Linear, or Gmail, or let ClarityOS's AI capture and categorize everything automatically.</p>
+      </div>
+      <div class="step" style="opacity: 1; transform: translateY(0px); transition: opacity 0.5s, transform 0.5s, border-color 0.25s;">
+        <div class="step-num">2</div>
+        <h3>AI prioritizes</h3>
+        <p>The Decision Engine processes your full task list against your goals, energy patterns, deadlines, and context to build your optimal priority stack.</p>
+      </div>
+      <div class="step" style="opacity: 1; transform: translateY(0px); transition: opacity 0.5s, transform 0.5s, border-color 0.25s;">
+        <div class="step-num">3</div>
+        <h3>You execute with clarity</h3>
+        <p>Work through your AI-ranked list knowing every decision has been made. No second-guessing. No overwhelm. Just clear, focused, high-impact action.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VISUAL / DASHBOARD SECTION -->
+<section class="visual-section">
+  <div class="section-inner">
+    <div style="text-align:center;margin-bottom:48px">
+      <div class="section-tag" style="text-align:center">The Dashboard</div>
+      <h2 class="section-title">Your command center for clarity</h2>
+    </div>
+    <div class="dashboard-full">
+      <div class="dash-full-header">
+        <div class="dash-full-header-left">
+          <div class="logo" style="font-size:14px">ClarityOS</div>
+          <div class="dash-sidebar-tabs">
+            <div class="dash-tab active">Overview</div>
+            <div class="dash-tab">Focus</div>
+            <div class="dash-tab">Insights</div>
+            <div class="dash-tab">Planner</div>
+          </div>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center">
+          <div class="ai-bar" style="padding:6px 12px;border-radius:8px">
+            <span style="font-size:11px;color:#A5B4FC">✦ AI is active</span>
+          </div>
+          <div class="author-avatar" style="width:30px;height:30px;background:linear-gradient(135deg,#6366F1,#8B5CF6);font-size:11px">YO</div>
+        </div>
+      </div>
+      <div class="dash-full-body">
+        <div class="dash-sidebar">
+          <div style="font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;padding:4px 12px;margin-bottom:8px">Workspace</div>
+          <div class="sidebar-item active"><span class="sidebar-icon">⬡</span> Dashboard</div>
+          <div class="sidebar-item"><span class="sidebar-icon">◎</span> Focus Mode</div>
+          <div class="sidebar-item"><span class="sidebar-icon">◈</span> Decisions</div>
+          <div class="sidebar-item"><span class="sidebar-icon">▣</span> Projects</div>
+          <div style="font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;padding:4px 12px;margin:16px 0 8px">Analytics</div>
+          <div class="sidebar-item"><span class="sidebar-icon">✦</span> AI Insights</div>
+          <div class="sidebar-item"><span class="sidebar-icon">○</span> Reports</div>
+          <div class="sidebar-item"><span class="sidebar-icon">◻</span> Integrations</div>
+        </div>
+        <div class="dash-main">
+          <div class="dash-main-header">
+            <div>
+              <div class="dash-main-title">Good morning, Alex ✦</div>
+              <div class="dash-main-sub">AI has queued 5 decisions for you today · Wednesday, Apr 16</div>
+            </div>
+            <button class="btn-primary" style="font-size:12px;padding:8px 16px">Enter Focus Mode</button>
+          </div>
+          <div class="dash-stats">
+            <div class="stat-card">
+              <div class="stat-label">Clarity Score</div>
+              <div class="stat-val">91</div>
+              <div class="stat-change up">↑ 8 from yesterday</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-label">Tasks Resolved</div>
+              <div class="stat-val">18</div>
+              <div class="stat-change up">↑ 3 vs avg</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-label">Open Decisions</div>
+              <div class="stat-val">5</div>
+              <div class="stat-change down">↓ 71% cleared</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-label">Focus Time</div>
+              <div class="stat-val">4.2h</div>
+              <div class="stat-change up">↑ above goal</div>
+            </div>
+          </div>
+          <div class="chart-bar-area">
+            <div class="bar-group"><div class="bar" style="height:40%"></div><div class="bar-label">Mon</div></div>
+            <div class="bar-group"><div class="bar" style="height:65%"></div><div class="bar-label">Tue</div></div>
+            <div class="bar-group"><div class="bar" style="height:55%"></div><div class="bar-label">Wed</div></div>
+            <div class="bar-group"><div class="bar" style="height:80%"></div><div class="bar-label">Thu</div></div>
+            <div class="bar-group"><div class="bar" style="height:90%"></div><div class="bar-label">Fri</div></div>
+            <div class="bar-group"><div class="bar" style="height:35%"></div><div class="bar-label">Sat</div></div>
+            <div class="bar-group"><div class="bar" style="height:25%"></div><div class="bar-label">Sun</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+  <div class="section-inner">
+    <div class="section-tag">Pricing</div>
+    <h2 class="section-title">Simple, transparent pricing</h2>
+    <p class="section-sub">No hidden fees. No feature paywalls. Pick the plan that fits your work style and upgrade anytime.</p>
+    <div class="pricing-grid">
+      <div class="pricing-card" style="opacity: 1; transform: translateY(0px); transition: opacity 0.5s, transform 0.5s, border-color 0.25s;">
+        <div class="plan-name">Starter</div>
+        <div class="plan-price">Free<span></span></div>
+        <div class="plan-desc">Get started with the basics, forever free.</div>
+        <ul class="plan-features">
+          <li><div class="check">✓</div>Up to 30 active tasks</li>
+          <li><div class="check">✓</div>Basic AI prioritization</li>
+          <li><div class="check">✓</div>Focus Mode (1 session/day)</li>
+          <li><div class="check">✓</div>7-day insights history</li>
+        </ul>
+        <button class="btn-ghost" style="width:100%;padding:12px">Get started free</button>
+      </div>
+      <div class="pricing-card featured" style="opacity: 1; transform: translateY(0px); transition: opacity 0.5s, transform 0.5s, border-color 0.25s;">
+        <div class="pricing-badge">Most Popular</div>
+        <div class="plan-name">Pro</div>
+        <div class="plan-price">$18<span> / mo</span></div>
+        <div class="plan-desc">For professionals who want full clarity.</div>
+        <ul class="plan-features">
+          <li><div class="check">✓</div>Unlimited tasks &amp; decisions</li>
+          <li><div class="check">✓</div>Full AI Decision Engine</li>
+          <li><div class="check">✓</div>Unlimited Focus sessions</li>
+          <li><div class="check">✓</div>Predictive Planning</li>
+          <li><div class="check">✓</div>App integrations (Notion, Linear)</li>
+          <li><div class="check">✓</div>90-day insights &amp; reports</li>
+        </ul>
+        <button class="btn-primary" style="width:100%;padding:12px">Start 14-day free trial</button>
+      </div>
+      <div class="pricing-card" style="opacity: 1; transform: translateY(0px); transition: opacity 0.5s, transform 0.5s, border-color 0.25s;">
+        <div class="plan-name">Team</div>
+        <div class="plan-price">$49<span> / mo</span></div>
+        <div class="plan-desc">For teams who want shared clarity.</div>
+        <ul class="plan-features">
+          <li><div class="check">✓</div>Everything in Pro</li>
+          <li><div class="check">✓</div>Up to 10 team members</li>
+          <li><div class="check">✓</div>Shared decision boards</li>
+          <li><div class="check">✓</div>Team insights &amp; analytics</li>
+          <li><div class="check">✓</div>Priority support</li>
+        </ul>
+        <button class="btn-ghost" style="width:100%;padding:12px">Talk to sales</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section" id="cta">
+  <div class="cta-box">
+    <h2>Start building clarity<br><span style="background:linear-gradient(135deg,#6366F1,#A78BFA,#60A5FA);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">today.</span></h2>
+    <p>Join thousands of remote workers, freelancers, and creatives who've replaced decision fatigue with focused, AI-guided action.</p>
+    <div class="cta-actions">
+      <button class="btn-primary">Get Clarity — it's free</button>
+      <button class="btn-ghost">View documentation</button>
+    </div>
+    <p style="font-size:12px;color:var(--muted);margin-top:20px">14-day free trial · No credit card · Cancel anytime</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="logo" style="font-size:16px">ClarityOS</div>
+  <ul class="footer-links">
+    <li><a href="file:///Users/natia/Downloads/clarityos.html#">Features</a></li>
+    <li><a href="file:///Users/natia/Downloads/clarityos.html#">Pricing</a></li>
+    <li><a href="file:///Users/natia/Downloads/clarityos.html#">Blog</a></li>
+    <li><a href="file:///Users/natia/Downloads/clarityos.html#">Changelog</a></li>
+    <li><a href="file:///Users/natia/Downloads/clarityos.html#">Privacy</a></li>
+    <li><a href="file:///Users/natia/Downloads/clarityos.html#">Terms</a></li>
+  </ul>
+  <span class="footer-copy">© 2025 ClarityOS, Inc.</span>
+</footer>
+
+<script>
+  document.querySelectorAll('.dash-tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      document.querySelectorAll('.dash-tab').forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+    });
+  });
+
+  document.querySelectorAll('.sidebar-item').forEach(item => {
+    item.addEventListener('click', () => {
+      document.querySelectorAll('.sidebar-item').forEach(i => i.classList.remove('active'));
+      item.classList.add('active');
+    });
+  });
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.style.opacity = '1';
+        e.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.feature-card, .testimonial, .step, .pricing-card').forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(20px)';
+    el.style.transition = 'opacity 0.5s ease, transform 0.5s ease, border-color 0.25s ease';
+    observer.observe(el);
+  });
+</script>
+
+
+
+</body></html>
